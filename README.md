@@ -1,2 +1,3 @@
-# .github
-public splash page
+# Welcome to example-zfoo
+
+This is the public splash page.
